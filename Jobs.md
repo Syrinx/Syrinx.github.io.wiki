@@ -8,20 +8,20 @@ The following phrases may seem familiar.
 
 The Senior IoT Software Engineer will be responsible for the design, implementation, unit testing and deployment of Service Oriented Architecture based software in alignment with REST standards in a highly scalable cloud infrastructure.
 
-**The ideal candidate will:**
+### The ideal candidate will:
 
 * Work with the engineering team members to identify the technical requirements for the product and create technical user stories
 * Implement defect free, highly scalable code and corresponding unit tests
 * Be part of an Agile team to deliver software to the production environment on a sprint cadence
 
-**Basic Qualifications:**
+### Basic Qualifications:
 
 * Bachelor degree in Computer Science or related field of Engineering
 * 1+ years of hands on experience with any public cloud including Microsoft Azure, Amazon Elastic Cloud, AWS, Cloud Foundry, GE Predix, Ayla IoT platform, IBM bluemix or other relevant IoT cloud
 * 3+ years of experience designing and developing software for the web/cloud
 * 5+ years of experience in web based software development with any relational/non-relational database.
 
-**Preferred Qualifications:**
+### Preferred Qualifications:
 
 * Strong skills in designing and implementing SOA based software.
 * Strong understanding of REST and SOAP standards.
@@ -90,10 +90,11 @@ Syrinx Consulting Corporation
 
 ---
 
-<h2>Senior Release Engineer (IAM)</h2>
+## Senior Release Engineer (IAM)
 
-<p>U.S. Citizens and those authorized to work in the U.S. are encouraged to apply. We are unable to sponsor at this time. No Corp to Corp.</p>
-<p>This role can be in Boston, MA or Dallas, TX, or Richmond, VA or San Fran, CA</p>
+U.S. Citizens and those authorized to work in the U.S. are encouraged to apply. We are unable to sponsor at this time. No Corp to Corp.
+
+This role can be in Boston, MA or Dallas, TX, or Richmond, VA or San Fran, CA
 
 <p class="meta">
   <i class="fa fa-laptop"></i>
@@ -112,33 +113,38 @@ Syrinx Consulting Corporation
   <span>Telecommuting not available Travel not required</span>
 </p>
 
-<h3>Senior Release Engineer Consultant:</h3>
-<p>Position is for a Release Engineer. Required Skill Set:</p>
-<ol>
-  <li>Active Directory</li>
-  <lil>Oracle LDAP</lil>
-  <li>Strong Security Background Contractor will be expected to manage/support ongoing release work around security initiatives.</li>
-</ol>
-<h3>Qualifications:</h3>
-<p>Must possess extensive knowledge of Active Directory systems and have direct experience designing, administering, installing, configuring and/or deploying them. Must have strong focus on security with experience or knowledge of information security principals and practical implementations of common security controls, such as: access controls, audit logging, security monitoring, secure communications, encryption Must possess a minimum of intermediate skills in server based operating systems as an administrator, either in Windows or Linux/Unix Must possess skills in troubleshooting and debugging Active Directory technologies as well as troubleshooting network connectivity issues as they pertain to authentication and authorization Experience using and supporting tools for managing and troubleshooting authentication services such as monitoring, reporting, automating, network traffic and application logging/diagnostics, etc. Experience managing or supporting complex directory services in enterprise level environments. Knowledge and direct experience managing or supporting technologies in Identity and Access Management, PKI, Virtual Directory, federated identity management and/or information protection. Knowledge and experience with supporting various authentication protocols (Kerberos, SAML, etc.) 5+ years of experience in creating or delivering strategic identity services Must possess the ability to work as a team member with globally distributed and cross-functional teams. Must have a strong security background with knowledge and experience in managing, designing or implementing security infrastructure or projects Must have strong written and verbal communication skills. Must be able to support periodic off hours or weekend work to support project activities during scheduled change windows. Additional Qualifications Development and scripting skills focused in the areas of Perl, shell scripting, C/C++, Java, PowerShell and/or MS .NET Framework are a plus. Oracle LDAP Familiarity with NIST Special Publications is a plus Good understanding of SSO. Experience with integrating SSO solutions is a plus.</p>
-<h3>Responsibilities:</h3>
-<p>Provide design, configuration, implementation, and/or management of Identity and Access Management systems for the Federal Reserve System, including incidents, service requests, and projects while in compliance with service level agreements, system standards and industry best practices. Infrastructure support including configuration changes, enhancements and upgrades Provide second level assistance, critical thinking and oversight to resolve complex issues and implementations. Interact with customers and IT service partners to provide consultation on Identity service integration for their applications Can provide a depth of expertise in one or more of the department's major technical Identity services or products, or can provide significant expertise across many products or services. After hours and weekend work may be required in order to perform tasks and maintenance that cannot be done during business hours.</p>
-<p>
-  Colin Reposa, VP Resource Management<br />
-  Syrinx Consulting Corporation<br />
-  (508) 648-8022<br />
-  <a href="mailto:creposa@syrinx.com">creposa@syrinx.com</a>
-</p>
+### Senior Release Engineer Consultant:
 
-<p><a href="mailto:apply@syrinx.com" class="apply-btn">Apply Now <i class="fa fa-envelope"></i></a></p>
+Position is for a Release Engineer. Required Skill Set:
 
-<hr />
+1. Active Directory
+2. Oracle LDAP
+3. Strong Security Background Contractor will be expected to manage/support ongoing release work around security initiatives.
 
-<h2>Senior QA Engineer (Financial Services)</h2>
+### Qualifications:
 
-<p>Boston, MA</p>
-<p>12 Month Contract (with extension)</p>
-<p>MUST HAVE EXPERIENCE IN INVESTMENT BANKING AND/OR ASSET MANAGEMENT DOMAINS</p>
+Must possess extensive knowledge of Active Directory systems and have direct experience designing, administering, installing, configuring and/or deploying them. Must have strong focus on security with experience or knowledge of information security principals and practical implementations of common security controls, such as: access controls, audit logging, security monitoring, secure communications, encryption Must possess a minimum of intermediate skills in server based operating systems as an administrator, either in Windows or Linux/Unix Must possess skills in troubleshooting and debugging Active Directory technologies as well as troubleshooting network connectivity issues as they pertain to authentication and authorization Experience using and supporting tools for managing and troubleshooting authentication services such as monitoring, reporting, automating, network traffic and application logging/diagnostics, etc. Experience managing or supporting complex directory services in enterprise level environments. Knowledge and direct experience managing or supporting technologies in Identity and Access Management, PKI, Virtual Directory, federated identity management and/or information protection. Knowledge and experience with supporting various authentication protocols (Kerberos, SAML, etc.) 5+ years of experience in creating or delivering strategic identity services Must possess the ability to work as a team member with globally distributed and cross-functional teams. Must have a strong security background with knowledge and experience in managing, designing or implementing security infrastructure or projects Must have strong written and verbal communication skills. Must be able to support periodic off hours or weekend work to support project activities during scheduled change windows. Additional Qualifications Development and scripting skills focused in the areas of Perl, shell scripting, C/C++, Java, PowerShell and/or MS .NET Framework are a plus. Oracle LDAP Familiarity with NIST Special Publications is a plus Good understanding of SSO. Experience with integrating SSO solutions is a plus.
+
+### Responsibilities:
+
+Provide design, configuration, implementation, and/or management of Identity and Access Management systems for the Federal Reserve System, including incidents, service requests, and projects while in compliance with service level agreements, system standards and industry best practices. Infrastructure support including configuration changes, enhancements and upgrades Provide second level assistance, critical thinking and oversight to resolve complex issues and implementations. Interact with customers and IT service partners to provide consultation on Identity service integration for their applications Can provide a depth of expertise in one or more of the department's major technical Identity services or products, or can provide significant expertise across many products or services. After hours and weekend work may be required in order to perform tasks and maintenance that cannot be done during business hours.
+
+Colin Reposa, VP Resource Management  
+Syrinx Consulting Corporation  
+(508) 648-8022  
+[creposa@syrinx.com](mailto:creposa@syrinx.com)
+
+<a href="mailto:apply@syrinx.com" class="apply-btn">Apply Now <i class="fa fa-envelope"></i></a>
+
+---
+
+## Senior QA Engineer (Financial Services)
+
+Boston, MA
+
+12 Month Contract (with extension)
+
+MUST HAVE EXPERIENCE IN INVESTMENT BANKING AND/OR ASSET MANAGEMENT DOMAINS
 
 <p class="meta">
   <i class="fa fa-laptop"></i>
@@ -157,24 +163,23 @@ Syrinx Consulting Corporation
   <span>Telecommuting not available Travel not required</span>
 </p>
 
-<ul>
-  <li>Perform White Box testing, Black box testing, Web services testing, Smoke testing, Unit testing, Back-End Testing, Screen validation testing, Data driven testing, Positive , Negative testing, System testing, Performance testing, Regression testing, End to End testing, Functional Testing, Integration testing and coordinates UAT.</li>
-  <li>Analyze business needs, user requirement and specifications, formulating changes and identified various test scenarios to make sure that the application is adhering to business standards.</li>
-  <li>Created Test strategies, Traceability Matrix document, various other matrix, Test plan, Test Scenarios and Test Cases on basis the requirements.</li>
-  <li>Perform database testing using SQL queries in MS SQL Server</li>
-  <li>Collaborate with Developers to make decisions that result in best business solutions; for example, determine best format and organization for tables in database.</li>
-  <li>Conduct requirements walkthrough within the testing team.</li>
-  <li>Perform functionality testing manually as per the test case and evaluated the test results.</li>
-  <li>Prepare test reports, Bugs Reports and testing status reports for the internal team and for the manager in charge of the project.</li>
-  <li>Done defect management and reports using Excel and Urban Turtle.</li>
-</ul>
-<h3>Environment:</h3>
-<p>.Net, WPF, SQL, Agile, MS Office, VB scripting, MS SharePoint, Mercury Quality Center, Windows XP, SQL Server, Urban Turtle</p>
-<p>
-  Colin Reposa, VP Resource Management<br />
-  Syrinx Consulting Corporation<br />
-  (508) 648-8022<br />
-  <a href="mailto:creposa@syrinx.com">creposa@syrinx.com</a>
-</p>
+* Perform White Box testing, Black box testing, Web services testing, Smoke testing, Unit testing, Back-End Testing, Screen validation testing, Data driven testing, Positive , Negative testing, System testing, Performance testing, Regression testing, End to End testing, Functional Testing, Integration testing and coordinates UAT.
+* Analyze business needs, user requirement and specifications, formulating changes and identified various test scenarios to make sure that the application is adhering to business standards.
+* Created Test strategies, Traceability Matrix document, various other matrix, Test plan, Test Scenarios and Test Cases on basis the requirements.
+* Perform database testing using SQL queries in MS SQL Server
+* Collaborate with Developers to make decisions that result in best business solutions; for example, determine best format and organization for tables in database.
+* Conduct requirements walkthrough within the testing team.
+* Perform functionality testing manually as per the test case and evaluated the test results.
+* Prepare test reports, Bugs Reports and testing status reports for the internal team and for the manager in charge of the project.
+* Done defect management and reports using Excel and Urban Turtle.
 
-<p><a href="mailto:apply@syrinx.com" class="apply-btn">Apply Now <i class="fa fa-envelope"></i></a></p>
+### Environment:
+
+.Net, WPF, SQL, Agile, MS Office, VB scripting, MS SharePoint, Mercury Quality Center, Windows XP, SQL Server, Urban Turtle
+
+Colin Reposa, VP Resource Management  
+Syrinx Consulting Corporation  
+(508) 648-8022  
+[creposa@syrinx.com](mailto:creposa@syrinx.com)
+
+<a href="mailto:apply@syrinx.com" class="apply-btn">Apply Now <i class="fa fa-envelope"></i></a>
