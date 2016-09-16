@@ -37,15 +37,15 @@ Syrinx Consulting Corporation
 (508) 648-8022  
 [creposa@syrinx.com](mailto:creposa@syrinx.com)
 
-<p><a href="mailto:apply@syrinx.com" class="apply-btn">Apply Now <i class="fa fa-envelope"></i></a></p>
+<a href="mailto:apply@syrinx.com" class="apply-btn">Apply Now <i class="fa fa-envelope"></i></a>
 
 ---
 
-<h2>Senior JavaScript Developer (React.js)</h2>
+## Senior JavaScript Developer (React.js)
 
-<p>This role can be partially remote. Must have experience with <strong>React.js</strong>.</p>
+This role can be partially remote. Must have experience with **React.js**.
 
-<p>We are looking for an awesome developer that has very strong skills in JavaScript and can test drive their code. You should also have an advanced knowledge of JavaScript, including prototype-based inheritance, event delegation, closures, AJAX, JSON, JS memory model.</p>
+We are looking for an awesome developer that has very strong skills in JavaScript and can test drive their code. You should also have an advanced knowledge of JavaScript, including prototype-based inheritance, event delegation, closures, AJAX, JSON, JS memory model.
 
 <p class="meta">
   <i class="fa fa-laptop"></i>
@@ -64,32 +64,31 @@ Syrinx Consulting Corporation
   <span>Telecommuting not available Travel not required</span>
 </p>
 
-<h3>Required:</h3>
-<ul>
-  <li>Experience with javascript toolchain, from build system to automated testing</li>
-  <li>Experience with ES6, react.js or similar frameworks</li>
-  <li>Experience producing and shipping at least one or more applications for desktop or mobile</li>
-  <li>Strong knowledge of JavaScript, HTML, CSS, DOM, AJAX, RestfulAPI</li>
-  <li>Experience with Agile processes</li>
-  <li>Strong communication skills</li>
-</ul>
-<h3>Nice to Have's:</h3>
-<ul>
-  <li>Experience with educational software</li>
-  <li>Experience with Flux and art.js</li>
-  <li>Experience with backend technology and frameworks, especially Java</li>
-</ul>
-<p>Many people that put javascript on their resumes, may have used it for some simple validation of form input, minor changes to pages such as putting in a jquery ui widget or a show/hide toggle. I'm looking for developers that have gone above and beyond that, and developed real applications. Individuals who have done this for the browser or they may have done this on the server side via nodejs. Experience applying coding patterns to their code (Module, Sandbox, etc), valued modularization, written unit tests, and optimized for performance. In other words, your experience using javascript as a first class coding language is exactly what they need. Other notables are advanced knowledge of javascript, including prototype-based inheritance, promises, event delegation, DOM queries, closures, callbacks, AJAX, JSON, and understand the JS memory model. Ideally, you'd have shown the ability to lead an effort, promote best practices, and help the rest of the team grow in their javascript ability.</p>
-<p>
-  Colin Reposa, VP Resource Management<br />
-  Syrinx Consulting Corporation<br />
-  (508) 648-8022<br />
-  <a href="mailto:creposa@syrinx.com">creposa@syrinx.com</a>
-</p>
+### Required:
 
-<p><a href="mailto:apply@syrinx.com" class="apply-btn">Apply Now <i class="fa fa-envelope"></i></a></p>
+* Experience with javascript toolchain, from build system to automated testing
+* Experience with ES6, react.js or similar frameworks
+* Experience producing and shipping at least one or more applications for desktop or mobile
+* Strong knowledge of JavaScript, HTML, CSS, DOM, AJAX, RestfulAPI
+* Experience with Agile processes
+* Strong communication skills
 
-<hr />
+### Nice to Have's:
+
+* Experience with educational software
+* Experience with Flux and art.js
+* Experience with backend technology and frameworks, especially Java
+
+Many people that put javascript on their resumes, may have used it for some simple validation of form input, minor changes to pages such as putting in a jquery ui widget or a show/hide toggle. I'm looking for developers that have gone above and beyond that, and developed real applications. Individuals who have done this for the browser or they may have done this on the server side via nodejs. Experience applying coding patterns to their code (Module, Sandbox, etc), valued modularization, written unit tests, and optimized for performance. In other words, your experience using javascript as a first class coding language is exactly what they need. Other notables are advanced knowledge of javascript, including prototype-based inheritance, promises, event delegation, DOM queries, closures, callbacks, AJAX, JSON, and understand the JS memory model. Ideally, you'd have shown the ability to lead an effort, promote best practices, and help the rest of the team grow in their javascript ability.
+
+Colin Reposa, VP Resource Management  
+Syrinx Consulting Corporation  
+(508) 648-8022  
+[creposa@syrinx.com](mailto:creposa@syrinx.com)
+
+<a href="mailto:apply@syrinx.com" class="apply-btn">Apply Now <i class="fa fa-envelope"></i></a>
+
+---
 
 <h2>Senior Release Engineer (IAM)</h2>
 
