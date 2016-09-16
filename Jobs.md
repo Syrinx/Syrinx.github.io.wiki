@@ -36,3 +36,5 @@ Colin Reposa, VP Resource Management
 Syrinx Consulting Corporation  
 (508) 648-8022  
 [creposa@syrinx.com](mailto:creposa@syrinx.com)
+
+<p><a href="mailto:apply@syrinx.com" class="apply-btn">Apply Now <i class="fa fa-envelope"></i></a></p>
