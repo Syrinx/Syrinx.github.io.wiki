@@ -35,4 +35,4 @@ The Senior IoT Software Engineer will be responsible for the design, implementat
 Colin Reposa, VP Resource Management  
 Syrinx Consulting Corporation  
 (508) 648-8022  
-creposa@syrinx.com
+<creposa@syrinx.com/>
