@@ -1,68 +1,45 @@
-<div class="pure-g">
-  <div class="pure-u-1-2">
-    <h2>Our Benefits</h2>
-    <ul>
-      <li>Job stability</li>
-      <li>Medical coverage</li>
-      <li>401k</li>
-      <li>Variety and flexibility of consulting and more!</li>
-    </ul>
-  </div>
-  <div class="pure-u-1-2">
-    <h2>How to apply</h2>
-    <p>Our currently open positions are always posted on Dice.com and are constantly updated. You can also forward us your Microsoft Word &copy; format resume to <a href="#">apply@syrinx.com</a>.</p>
-  </div>
-</div>
+## Senior IoT Cloud Engineer
 
-<hr />
+We're seeking innovative, experienced and team oriented senior software engineers with proven IoT development experience in our Needham, MA location.
 
-<h2>Senior IoT Cloud Engineer</h2>
+If you have 5+ years of Object Oriented software development experience, the ability to design web based software for scalable applications, experience in REST and SOAP standards... we'd like to talk with you.
 
-<p>We're seeking innovative, experienced and team oriented senior software engineers with proven IoT development experience in our Needham, MA location.</p>
+The following phrases may seem familiar.
 
-<p>If you have 5+ years of Object Oriented software development experience, the ability to design web based software for scalable applications, experience in REST and SOAP standards... we'd like to talk with you.</p>
+The Senior IoT Software Engineer will be responsible for the design, implementation, unit testing and deployment of Service Oriented Architecture based software in alignment with REST standards in a highly scalable cloud infrastructure.
 
-<p>The following phrases may seem familiar.</p>
+**The ideal candidate will:**
 
-<p>The Senior IoT Software Engineer will be responsible for the design, implementation, unit testing and deployment of Service Oriented Architecture based software in alignment with REST standards in a highly scalable cloud infrastructure.</p>
+* Work with the engineering team members to identify the technical requirements for the product and create technical user stories
+* Implement defect free, highly scalable code and corresponding unit tests
+* Be part of an Agile team to deliver software to the production environment on a sprint cadence
 
-<p><strong>The ideal candidate will:</strong></p>
-<ul>
-  <li>Work with the engineering team members to identify the technical requirements for the product and create technical user stories</li>
-  <li>Implement defect free, highly scalable code and corresponding unit tests</li>
-  <li>Be part of an Agile team to deliver software to the production environment on a sprint cadence</li>
-</ul>
+**Basic Qualifications:**
 
-<p><strong>Basic Qualifications:</strong></p>
-<ul>
-  <li>Bachelor degree in Computer Science or related field of Engineering</li>
-  <li>1+ years of hands on experience with any public cloud including Microsoft Azure, Amazon Elastic Cloud, AWS, Cloud Foundry, GE Predix, Ayla IoT platform, IBM bluemix or other relevant IoT cloud</li>
-  <li>3+ years of experience designing and developing software for the web/cloud</li>
-  <li>5+ years of experience in web based software development with any relational/non-relational database.</li>
-</ul>
+* Bachelor degree in Computer Science or related field of Engineering
+* 1+ years of hands on experience with any public cloud including Microsoft Azure, Amazon Elastic Cloud, AWS, Cloud Foundry, GE Predix, Ayla IoT platform, IBM bluemix or other relevant IoT cloud
+* 3+ years of experience designing and developing software for the web/cloud
+* 5+ years of experience in web based software development with any relational/non-relational database.
 
-<p><strong>Preferred Qualifications:</strong></p>
-<ul>
-  <li>Strong skills in designing and implementing SOA based software.</li>
-  <li>Strong understanding of REST and SOAP standards.</li>
-  <li>Strong understanding of ASP.NET framework 3.5 and above, C# and data interchange standards including XML, JSON.</li>
-  <li>Strong background in OOD Architectural software programming, general network communication protocols like TCP/IP, file systems and database access.</li>
-  <li>Good experience with Microsoft Visual Studio 2010 or 2012 with Microsoft Entity Framework, or Microsoft NuGets.</li>
-  <li>Hands on experience with PowerShell, Azure Resource Manager (or equivalent technology) and Octopus automated deployment</li>
-  <li>Hands on Experience with Azure micro services including Cloud services, Worker roles, IoT Hub and Service Fabric clusters</li>
-  <li>Understanding of No SQL databases and its trade-offs</li>
-</ul>
+**Preferred Qualifications:**
 
-<p>
-  Colin Reposa, VP Resource Management<br />
-  Syrinx Consulting Corporation<br />
-  (508) 648-8022<br />
-  <a href="mailto:creposa@syrinx.com">creposa@syrinx.com</a>
-</p>
+* Strong skills in designing and implementing SOA based software.
+* Strong understanding of REST and SOAP standards.
+* Strong understanding of ASP.NET framework 3.5 and above, C# and data interchange standards including XML, JSON.
+* Strong background in OOD Architectural software programming, general network communication protocols like TCP/IP, file systems and database access.
+* Good experience with Microsoft Visual Studio 2010 or 2012 with Microsoft Entity Framework, or Microsoft NuGets.
+* Hands on experience with PowerShell, Azure Resource Manager (or equivalent technology) and Octopus automated deployment
+* Hands on Experience with Azure micro services including Cloud services, Worker roles, IoT Hub and Service Fabric clusters
+* Understanding of No SQL databases and its trade-offs
+
+Colin Reposa, VP Resource Management  
+Syrinx Consulting Corporation  
+(508) 648-8022  
+[creposa@syrinx.com](mailto:creposa@syrinx.com)
 
 <p><a href="mailto:apply@syrinx.com" class="apply-btn">Apply Now <i class="fa fa-envelope"></i></a></p>
 
-<hr />
+---
 
 <h2>Senior JavaScript Developer (React.js)</h2>
 
