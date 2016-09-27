@@ -1,3 +1,25 @@
+## Senior Back-End JAVA/J2EE Developer
+
+### This role is on-site with a Syrinx Educational Technology Partner in Chelmsford, MA
+
+### 12+ Month Contract with Possible Extension (Syrinx will full-time if desired)
+
+You’ll have the opportunity to wear multiple hats and play a key role in product development. This would be an amazing opportunity with a small "SWAT Style" team of passionate, results-driven, engineers. In an effort to design and develop code that delivers rich experiences developing in Java/J2EE technologies, simple to complex MySQL queries, Amazon AWS pipelines and working in AWS eco-system. 
+
+* 7+ years of experience in designing and developing Java/J2EE solutions
+* Strong experience with SQL and Relational databases (MySQL preferred)
+* Experience working with the Agile with Scrum methodology
+* Experience with AWS ecosystems.
+
+Apply direct to: 
+
+Colin Reposa, VP Resource Management  
+Syrinx Consulting Corporation  
+(508) 648-8022  
+[creposa@syrinx.com](mailto:creposa@syrinx.com)
+
+---
+
 ## Senior IoT Cloud Engineer
 
 We're seeking innovative, experienced and team oriented senior software engineers with proven IoT development experience in our Needham, MA location.
