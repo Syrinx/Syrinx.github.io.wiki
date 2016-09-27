@@ -2,7 +2,7 @@
 
 ### This role is on-site with a Syrinx Educational Technology Partner in Chelmsford, MA
 
-### 12+ Month Contract with Possible Extension (Syrinx will full-time if desired)
+### 12+ Month Contract with Possible Extension (Syrinx will hire full-time if desired)
 
 You’ll have the opportunity to wear multiple hats and play a key role in product development. This would be an amazing opportunity with a small "SWAT Style" team of passionate, results-driven, engineers. In an effort to design and develop code that delivers rich experiences developing in Java/J2EE technologies, simple to complex MySQL queries, Amazon AWS pipelines and working in AWS eco-system. 
 
