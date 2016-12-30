@@ -1,3 +1,27 @@
+## Senior JAVA Developer
+
+### This role is with a Syrinx Healthcare Technology Partner in Portland, ME. We have some flexibility for remote work, but expect someone to be on-site at least 2 days per week.
+
+### 12+ Month Contract with Possible Extension (Syrinx will hire full-time if desired)
+
+You’ll have the opportunity to wear multiple hats and play a key role in product development. This would be an amazing opportunity with a small "SWAT Style" team of passionate, results-driven, engineers. In an effort to design and develop code that delivers rich experiences developing in Java technologies (Spring/Hibernate), GUI, and MySQL
+7+ years of experience in designing and developing Java solutions with Spring/Hibernate.
+
+* Ability to work on the full stack both front end GUI and backend processes
+* Prefer working knowledge of JAVA Swing GUI Toolkit
+* Strong experience with Relational databases such as MySQL or Sybase.
+* Experience working with the Agile with Scrum methodology.
+* Experience with Web Services Development including Restful API development.
+ 
+Apply direct to: 
+
+Colin Reposa, VP Resource Management  
+Syrinx Consulting Corporation  
+(508) 648-8022  
+[creposa@syrinx.com](mailto:creposa@syrinx.com)
+
+---
+
 ## Senior Back-End JAVA/J2EE Developer
 
 ### This role is on-site with a Syrinx Educational Technology Partner in Chelmsford, MA
