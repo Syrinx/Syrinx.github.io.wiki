@@ -1,3 +1,31 @@
+## Senior JavaScript Consultant
+
+### This role is with a Syrinx Educational Technology Partner in Boston, MA. We have some flexibility for remote work, but expect someone to be on-site at least 3-4 days per week.
+
+### 12+ Month Contract with Possible Extension (Syrinx will hire full-time if desired)
+
+**Description**
+
+Must have experience with AngularJS 2.0 or React.js or ES6 development
+
+We are looking for an awesome developer that has very strong skills in JavaScript and can test drive their code. You should also have an advanced knowledge of JavaScript, including prototype-based inheritance, event delegation, closures, AJAX, JSON, JS memory model. 
+
+Required:
+
+* Experience with javascript toolchain, from build system to automated testing
+* Experience with ES6, AngularJS 2.0 or similar frameworks
+* Experience with WebPack 2 (tree shaking, pre compilation), Angular 2, TypeScript, and Sass
+* Strong knowledge of JavaScript, HTML, CSS, DOM, AJAX, RestfulAPI
+* Experience with Agile processes
+* Strong communication skills
+* Experience with educational software
+* Experience with backend technology and frameworks.
+ 
+
+Apply direct to: 
+ 
+[apply@syrinx.com](mailto:apply@syrinx.com)
+
 ## Senior Scrum Master
 
 ### This role is with a Syrinx Healthcare Technology Partner in Portland, ME. We have some flexibility for remote work, but expect someone to be on-site at least 2 days per week.
