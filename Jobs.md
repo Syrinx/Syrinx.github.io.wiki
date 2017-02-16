@@ -21,10 +21,32 @@ Required:
 * Experience with educational software
 * Experience with backend technology and frameworks.
  
-
 Apply direct to: 
  
 [apply@syrinx.com](mailto:apply@syrinx.com)
+
+---
+
+## Senior API Gateway Engineer/Architect
+
+### 12+ Month Contract with Possible Extension (Syrinx will hire full-time if desired)
+
+### Must have hands-on experience with one of the following technologies: Apigee, Layer 7, Mulesoft, Axway API Gateway
+
+**Description**
+
+* Candidates will be an integral part of our API management practice.
+* Two years hands on development experience on API Management platform(s).
+* Good understanding/exposure to overall API-Management concepts & fundamentals.
+* Experience in defining overall API architecture, API implementations, integration and deployment of API management platforms. Candidates will need to be able to perform hands-on technical development to implement policies.
+* Hands on experience with one of the following technologies: Apigee, Layer 7, Mulesoft, Axway API Gateway
+* Working experience using web services and API’s built on SOAP or REST and using XML or JSON.
+ 
+Apply direct to: 
+ 
+[apply@syrinx.com](mailto:apply@syrinx.com)
+
+---
 
 ## Senior Scrum Master
 
