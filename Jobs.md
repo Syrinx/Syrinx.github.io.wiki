@@ -1,4 +1,5 @@
-## Senior DevOps Engineer, Boston, MA 
+## Senior DevOps Engineer 
+Boston, MA 
 
 ### The Senior Cloud Services Engineer / DevOps Engineer is responsible for the design, development, release, and ongoing operations of the automation framework, architecture, tooling, and processes that support our technology platforms and services.   This practice is the core of how our technology products are developed, deployed, and operated at scale, and is helping to unify technology operations.
 
