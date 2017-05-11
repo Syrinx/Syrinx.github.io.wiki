@@ -1,3 +1,29 @@
+## Senior Software Engineer 
+
+* Work on all the phases of software development lifecycle involving - requirement analysis, design, development and maintenance of enterprise grade applications. 
+* Design high-volume, low-latency applications for mission-critical systems, delivering high-availability and performance.
+* Build robust applications using .NET/C# & JAVA/J2EE Technologies. 
+* Develop high performant stored procedures and functions for the data driven applications which involves most of the business logic implementation in databases. 
+* Prepare technical detailed design document for review with stake holders before development. 
+* Ensure that designs are in compliance with specifications, and coding standards are as per industry standards. 
+* Support release process (generating application files – EAR, database scripts and deploy to target environments) using ant or maven. 
+* Investigate alternatives and technologies and present these for architectural review.
+* Design, develop, qualify, and deliver new and enhanced functionality for organizations requirements; 
+* Perform test planning and execution;
+* Document software product;
+* Provide internal support in prototyping new solutions with new functionality;
+* Give demonstrations of existing product functionality;
+* Give guidance on proper product usage;
+* Fix bugs in existing product. 
+
+### Minimum requirements: 
+
+Bachelor’s degree or foreign equivalent degree in Computer Science or related field, followed by five (5) years of progressively responsible experience in software development which can be gained concurrently and must include .NET, C#m SQL, Oracle Database, WebServices/REST, Spring, Hibernate, Websphere Application Server, HTML/CSS/AJAX/JAVASCRIPT, Servlets/JSP, and at least 1 year experience following Agile methodology.
+
+Job Location: 160 Gould Street, Suite 116, Needham, MA 02494. May be assigned to various unanticipated worksites within the U.S. 40 hours per week, 9:00am to 5:00pm. Send resume and letter of application detailing experience to Colin Reposa, VP, Resource Management, 160 Gould Street, Suite 116, Needham, MA 02494; creposa@syrinxconsulting.com
+
+
+---
 ## Senior DevOps Engineer 
 Boston, MA 
 
