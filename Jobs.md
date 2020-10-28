@@ -1,7 +1,7 @@
 ## Lead Software Architect (Cyber Security)
 This role is based in Concord, MA with a Syrinx Cyber Security Partner (Remote for now)
 
-** Apply here: https://tinyurl.com/y4tmuyjv **
+** Get More Information on this job and Apply here on LinkedIn: https://tinyurl.com/y4tmuyjv **
 
 ---
 
