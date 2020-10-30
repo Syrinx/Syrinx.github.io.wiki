@@ -1,4 +1,4 @@
-## Lead Software Architect (Cyber Security)**
+## Lead Software Architect (Cyber Security)
 This role is based in Concord, MA with a Syrinx Cyber Security Partner (Remote for now)
 
 _Targeting cloud architecture experience for software products that involve Cyber Security, AI, Unified Threat Management, Encryption or Network Security._
@@ -7,7 +7,7 @@ _Targeting cloud architecture experience for software products that involve Cybe
 
 ---
 
-## Technical Product Manager (Cyber Security)**
+## Technical Product Manager (Cyber Security)
 This role is based in Concord, MA with a Syrinx Cyber Security Partner (Remote for now)
 
 _Prior experience in delivering SaaS security solutions for small businesses and enterprises is highly desirable._
@@ -16,7 +16,7 @@ _Prior experience in delivering SaaS security solutions for small businesses and
 
 ---
 
-## Senior JavaScript Developer (ReactJS)**
+## Senior JavaScript Developer (ReactJS)
 Prefer candidates local to the Boston area, but this is remote for now
 
 _ We are adding senior and principal level talent to our engineering team. We have a rich software stack with which we solve a wide range of challenges such as embedded custom hardware and firmware, mobile-first user experience, analytics, and scalable real-time scheduling._
@@ -25,7 +25,7 @@ _ We are adding senior and principal level talent to our engineering team. We ha
 
 ---
 
-## Principal Database Engineer (Consultant)**
+## Principal Database Engineer (Consultant)
 This role is with a Syrinx Financial Services Partner. Prefer candidates local to the Boston area, but this is remote for now
 
 _The Principal Database Engineer will ensure the availability and optimization of our production, development, and QA database environments. We currently run MS SQL Server run on prem. You will be migrating to alternative data stores that may be more appropriate based on the latency, parallelization and isolation demands of a variety of critical use cases. Experience with cloud native database technologies is helpful (AWS preferred). _
@@ -34,7 +34,7 @@ _The Principal Database Engineer will ensure the availability and optimization o
 
 ---
 
-## Senior Java Developer (Consultant)**
+## Senior Java Developer (Consultant)
 This role is with a Syrinx Financial Technology Partner. Prefer candidates local to the Boston area, but this is remote for now
 
 _You’ll have the opportunity to wear multiple hats and play a key role in product development with a growing start-up within a global company and innovation leader in the financial industry._
@@ -43,7 +43,7 @@ _You’ll have the opportunity to wear multiple hats and play a key role in prod
 
 ---
 
-## Java Developer (Mid-Level)**
+## Java Developer (Mid-Level)
 This role is with a Syrinx Financial Technology Partner. Prefer candidates local to the Boston area, but this is remote for now
 
 _You’ll have the opportunity to wear multiple hats and play a key role in product development with a growing start-up within a global company and innovation leader in the financial industry._
@@ -52,7 +52,7 @@ _You’ll have the opportunity to wear multiple hats and play a key role in prod
 
 ---
 
-## SDET - Software Development Engineer in Test **
+## SDET - Software Development Engineer in Test 
 This role is with a Syrinx Financial Technology Partner. Prefer candidates local to the Boston area, but this is remote for now
 
 _Requires coding experience with Java or Python. As an SDET you will collaborate with user experience and software development professionals to define test execution plans that ensure tactical automation coverage is provided for the work on a sprint-by-sprint basis. _
