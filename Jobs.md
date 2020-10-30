@@ -15,7 +15,7 @@ Prior experience in delivering SaaS security solutions for small businesses and 
 ---
 
 ## Senior Scrum Master
-Onsite in Billerica, MA
+This role is based in Chelmsford, MA with a Syrinx Educational Technology Partner (Remote for now)
 
 We are looking for a Senior Scrum Master with a heavy emphasis on Agile/Scrum experience for one of our local educational technology clients.
 
