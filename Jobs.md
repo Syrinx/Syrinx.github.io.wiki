@@ -1,7 +1,16 @@
 ## Lead Software Architect (Cyber Security)
 This role is based in Concord, MA with a Syrinx Cyber Security Partner (Remote for now)
+Targeting cloud architecture experience for software products that involve Cyber Security, AI, Unified Threat Management, Encryption or Network Security.
 
 ** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/y4tmuyjv **
+
+---
+
+## Technical Product Manager (Cyber Security)
+This role is based in Concord, MA with a Syrinx Cyber Security Partner (Remote for now)
+Prior experience in delivering SaaS security solutions for small businesses and enterprises is highly desirable.
+
+** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/y48592rh **
 
 ---
 
@@ -30,7 +39,6 @@ Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 ---
 
 ## Senior Site Reliability Engineer (SRE)
-This role is on-site in Boston, MA or Weston, MA
 
 U.S. Citizens and those authorized to work in the U.S. are encouraged to apply. We are unable to sponsor at this time. No Corp to Corp.
 
@@ -87,7 +95,7 @@ Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 
 ## Senior JavaScript Developer (ReactJS) ##
 12+ Month Contract with Possible Extension (Client will convert full time, if desired)
-We are hiring for multiple roles in Boston, MA and Chelmsford, MA for mid-level and senior-level experienced ReactJS engineers.
+We are hiring for multiple roles with partners in Boston, MA and Chelmsford, MA for mid-level and senior-level experienced ReactJS engineers.
 
 We have projects in the Ed Tech, Fin Tech, and Real Estate Tech domains right now!
 
@@ -110,7 +118,6 @@ Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 ## Senior Java Developer 
 
 This role is with a Syrinx Healthcare Technology Partner in Portland, ME
-We have some flexibility for remote work, but expect someone to be on-site at least 2 days per week.
  
 You’ll have the opportunity to wear multiple hats and play a key role in product development. You will work with a small "SWAT Style" team of passionate, results-driven, engineers.
 
@@ -133,7 +140,8 @@ Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 ---
 
 ## Senior Back-End JAVA/J2EE Developer
-### This role is on-site with a Syrinx Educational Technology Partner in Boston, MA
+### This role is on-site with a Syrinx Educational Technology Partner in Boston, MA (Remote for now)
+
 You’ll have the opportunity to wear multiple hats and play a key role in product development. This would be an amazing opportunity with a small "SWAT Style" team of passionate, results-driven, engineers. In an effort to design and develop code that delivers rich experiences developing in Java/J2EE technologies, simple to complex MySQL queries, Amazon AWS pipelines and working in AWS eco-system. 
 * 7+ years of experience in designing and developing Java/J2EE solutions
 * Strong experience with SQL and Relational databases (MySQL preferred)
