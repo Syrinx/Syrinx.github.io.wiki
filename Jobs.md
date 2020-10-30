@@ -1,6 +1,7 @@
 ## Lead Software Architect (Cyber Security)
 This role is based in Concord, MA with a Syrinx Cyber Security Partner (Remote for now)
-Targeting cloud architecture experience for software products that involve Cyber Security, AI, Unified Threat Management, Encryption or Network Security.
+
+_Targeting cloud architecture experience for software products that involve Cyber Security, AI, Unified Threat Management, Encryption or Network Security._
 
 ** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/y4tmuyjv **
 
@@ -8,7 +9,8 @@ Targeting cloud architecture experience for software products that involve Cyber
 
 ## Technical Product Manager (Cyber Security)
 This role is based in Concord, MA with a Syrinx Cyber Security Partner (Remote for now)
-Prior experience in delivering SaaS security solutions for small businesses and enterprises is highly desirable.
+
+_Prior experience in delivering SaaS security solutions for small businesses and enterprises is highly desirable._
 
 ** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/y48592rh **
 
