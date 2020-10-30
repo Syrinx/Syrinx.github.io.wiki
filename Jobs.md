@@ -1,4 +1,4 @@
-**## Lead Software Architect (Cyber Security)**
+## Lead Software Architect (Cyber Security)**
 This role is based in Concord, MA with a Syrinx Cyber Security Partner (Remote for now)
 
 _Targeting cloud architecture experience for software products that involve Cyber Security, AI, Unified Threat Management, Encryption or Network Security._
@@ -7,12 +7,61 @@ _Targeting cloud architecture experience for software products that involve Cybe
 
 ---
 
-**## Technical Product Manager (Cyber Security)**
+## Technical Product Manager (Cyber Security)**
 This role is based in Concord, MA with a Syrinx Cyber Security Partner (Remote for now)
 
 _Prior experience in delivering SaaS security solutions for small businesses and enterprises is highly desirable._
 
 ** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/y48592rh **
+
+---
+
+## Senior JavaScript Developer (ReactJS)**
+Prefer candidates local to the Boston area, but this is remote for now
+
+_ We are adding senior and principal level talent to our engineering team. We have a rich software stack with which we solve a wide range of challenges such as embedded custom hardware and firmware, mobile-first user experience, analytics, and scalable real-time scheduling._
+
+** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/y5xtmo9f **
+
+---
+
+## Principal Database Engineer (Consultant)**
+This role is with a Syrinx Financial Services Partner. Prefer candidates local to the Boston area, but this is remote for now
+
+_The Principal Database Engineer will ensure the availability and optimization of our production, development, and QA database environments. We currently run MS SQL Server run on prem. You will be migrating to alternative data stores that may be more appropriate based on the latency, parallelization and isolation demands of a variety of critical use cases. Experience with cloud native database technologies is helpful (AWS preferred). _
+
+** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/yxsyngoc **
+
+---
+
+## Senior Java Developer (Consultant)**
+This role is with a Syrinx Financial Technology Partner. Prefer candidates local to the Boston area, but this is remote for now
+
+_You’ll have the opportunity to wear multiple hats and play a key role in product development with a growing start-up within a global company and innovation leader in the financial industry._
+
+** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/y2a84ok4 **
+
+---
+
+## Java Developer (Mid-Level)**
+This role is with a Syrinx Financial Technology Partner. Prefer candidates local to the Boston area, but this is remote for now
+
+_You’ll have the opportunity to wear multiple hats and play a key role in product development with a growing start-up within a global company and innovation leader in the financial industry._
+
+** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/yxpqz66n **
+
+---
+
+## SDET - Software Development Engineer in Test **
+This role is with a Syrinx Financial Technology Partner. Prefer candidates local to the Boston area, but this is remote for now
+
+_Requires coding experience with Java or Python. As an SDET you will collaborate with user experience and software development professionals to define test execution plans that ensure tactical automation coverage is provided for the work on a sprint-by-sprint basis. _
+
+_Each sprint, you will write automation tests and create new test harnesses. As necessary, you will implement new automation tools and create automated test systems. Over the first three months, you will help define the test automation plan and test automation environment for your team while delivering upon sprint goals for the team._
+
+_Three months and beyond, you’ll help ensure the foundation you establish with your team facilitates best practices and build a community of practice across multiple scrum teams._
+
+** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/y665qj46 **
 
 ---
 
@@ -139,18 +188,7 @@ You’ll have the opportunity to wear multiple hats and play a key role in produ
 •	Demonstrated interest in creating a better development process
 
 Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
----
 
-## Senior Back-End JAVA/J2EE Developer
-### This role is on-site with a Syrinx Educational Technology Partner in Boston, MA (Remote for now)
-
-You’ll have the opportunity to wear multiple hats and play a key role in product development. This would be an amazing opportunity with a small "SWAT Style" team of passionate, results-driven, engineers. In an effort to design and develop code that delivers rich experiences developing in Java/J2EE technologies, simple to complex MySQL queries, Amazon AWS pipelines and working in AWS eco-system. 
-* 7+ years of experience in designing and developing Java/J2EE solutions
-* Strong experience with SQL and Relational databases (MySQL preferred)
-* Experience working with the Agile with Scrum methodology
-* Experience with AWS ecosystems.
-
-Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 ---
 
 ## Senior IoT Cloud Engineer
@@ -167,5 +205,5 @@ The Senior IoT Software Engineer will be responsible for the design, implementat
 * Understanding of No SQL databases and its trade-offs
 
 Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
----
 
+---
