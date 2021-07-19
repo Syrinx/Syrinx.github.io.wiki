@@ -1,12 +1,9 @@
-**## Big Data Developer (Scala)**
+**Big Data Developer (Scala)**
 **Remote role**
 
 * Experience working in Data Integration projects.
-
 * Hands on experience with Bigdata/ Hadoop - Spark, Scala, Map Reduce, Hive, Impala, Oozie, etc is required.
-
 * Experience in developing Spark jobs and Spark Streaming jobs is required.
-
 * Hands-on experience in CICD & Jenkins is required.
 
 _What we’d love to see:·        _
@@ -16,7 +13,7 @@ _What we’d love to see:·        _
 * 2+ years(s) experience with Scala as a programming language is highly preferred
 * Database experience. Be one with SQL, know and understand the value of an ORM, and even more importantly, when not to use one
 
-** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
+Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 
 ---
 
