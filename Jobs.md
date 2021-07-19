@@ -1,9 +1,19 @@
-## Lead Software Architect (Cyber Security)
-This role is based in Concord, MA with a Syrinx Cyber Security Partner (Remote for now)
+## Big Data Developer (Scala)
+Remote role
 
-_Targeting cloud architecture experience for software products that involve Cyber Security, AI, Unified Threat Management, Encryption or Network Security._
+• Experience working in Data Integration projects.
+• Hands on experience with Bigdata/ Hadoop - Spark, Scala, Map Reduce, Hive, Impala, Oozie, etc is required.
+• Experience in developing Spark jobs and Spark Streaming jobs is required.
+• Hands-on experience in CICD & Jenkins is required.
 
-** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/y4tmuyjv **
+What we’d love to see:·        
+
+5+ year(s) experience in development with the JVM
+3+ year(s) experience in server side development
+2+ years(s) experience with Scala as a programming language is highly preferred
+Database experience. Be one with SQL, know and understand the value of an ORM, and even more importantly, when not to use one
+
+** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 
 ---
 
@@ -12,7 +22,7 @@ This role is based in Concord, MA with a Syrinx Cyber Security Partner (Remote f
 
 _Prior experience in delivering SaaS security solutions for small businesses and enterprises is highly desirable._
 
-** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/y48592rh **
+** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 
 ---
 
@@ -21,7 +31,7 @@ Prefer candidates local to the Boston area, but this is remote for now
 
 _ We are adding senior and principal level talent to our engineering team. We have a rich software stack with which we solve a wide range of challenges such as embedded custom hardware and firmware, mobile-first user experience, analytics, and scalable real-time scheduling._
 
-** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/y5xtmo9f **
+** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 
 ---
 
@@ -30,7 +40,7 @@ This role is with a Syrinx Financial Services Partner. Prefer candidates local t
 
 _The Principal Database Engineer will ensure the availability and optimization of our production, development, and QA database environments. We currently run MS SQL Server run on prem. You will be migrating to alternative data stores that may be more appropriate based on the latency, parallelization and isolation demands of a variety of critical use cases. Experience with cloud native database technologies is helpful (AWS preferred). _
 
-** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/yxsyngoc **
+** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 
 ---
 
@@ -39,7 +49,7 @@ This role is with a Syrinx Financial Technology Partner. Prefer candidates local
 
 _You’ll have the opportunity to wear multiple hats and play a key role in product development with a growing start-up within a global company and innovation leader in the financial industry._
 
-** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/y2a84ok4 **
+** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 
 ---
 
@@ -48,7 +58,7 @@ This role is with a Syrinx Financial Technology Partner. Prefer candidates local
 
 _You’ll have the opportunity to wear multiple hats and play a key role in product development with a growing start-up within a global company and innovation leader in the financial industry._
 
-** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/yxpqz66n **
+** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 
 ---
 
@@ -61,7 +71,7 @@ _Each sprint, you will write automation tests and create new test harnesses. As 
 
 _Three months and beyond, you’ll help ensure the foundation you establish with your team facilitates best practices and build a community of practice across multiple scrum teams._
 
-** Get more Information on this job and apply here on LinkedIn: https://tinyurl.com/y665qj46 **
+** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 
 ---
 
