@@ -15,6 +15,51 @@ _What we’d love to see:_
 * Database experience. Be one with SQL, know and understand the value of an ORM, and even more importantly, when not to use one
 
 Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
+---
+
+## Senior Data Engineer Consultant
+
+Relevant Experience:
+
+* 5+ years of design & development experience
+* Strong Java development background
+* Experience with Apache Spark using Java and/or Scala
+* Experience with messaging systems like Apache Kafka and Google Pub-Sub
+* Experience with relational databases like MySQL, MariaDB and Postgres
+* Experience with AVRO, Parquet file format and schema evolution techniques
+* Experience with Graph concepts and technologies like Neo4j is a plus
+* Experience with Apache Storm is a plus
+* Experience in distributed complex architectures supporting high volume and high-performance real-time processing is a plus
+* Knowledge of NoSQL products is a plus
+* Have some experience or interest with GCP (Google Cloud platform)
+
+Technical/Functional Skills:
+
+* Collaborate with the product owner, architects, and other developers to design, prototype and develop enterprise class software
+* Port and adapt the on-premise platform for deployment on GCP
+* Maintain existing code and make improvements to increase maintainability, performance, and scalability
+* Support software rollouts in production
+* Support, debug and fix issues on production systems as 2nd level support
+* Constantly improve code quality and test coverage
+
+Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
+
+---
+
+## Software Engineer (Java)
+__This is a remote role with a Syrinx Ad Tech Partner
+__12+ Month Contract with Possible Extension (Syrinx will hire full-time if desired)
+
+We are looking for Java engineers who have worked on Big Data technologies such as Hadoop, Apache Spark, Apache Storm , Datalakes.
+
+* 3+ years software development experience in Java environments.
+* Some Big Data experience with Hadoop, clustering or large data querying 
+* Experience with CI/CD build tools, and DevOps processes
+* Spring: Spring Boot, Spring Data
+* API development: The ability to define and build a REST or RPC style API in order to communicate with other parts of platform.
+* Experience with API Development and consumption and microservices architecture
+ 
+Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
 
 ---
 
@@ -23,7 +68,7 @@ This role is based in Concord, MA with a Syrinx Cyber Security Partner (Remote f
 
 _Prior experience in delivering SaaS security solutions for small businesses and enterprises is highly desirable._
 
-** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
+** Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
 
 ---
 
@@ -32,7 +77,7 @@ Prefer candidates local to the Boston area, but this is remote for now
 
 _ We are adding senior and principal level talent to our engineering team. We have a rich software stack with which we solve a wide range of challenges such as embedded custom hardware and firmware, mobile-first user experience, analytics, and scalable real-time scheduling._
 
-** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
+** Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
 
 ---
 
@@ -41,7 +86,7 @@ This role is with a Syrinx Financial Services Partner. Prefer candidates local t
 
 _The Principal Database Engineer will ensure the availability and optimization of our production, development, and QA database environments. We currently run MS SQL Server run on prem. You will be migrating to alternative data stores that may be more appropriate based on the latency, parallelization and isolation demands of a variety of critical use cases. Experience with cloud native database technologies is helpful (AWS preferred). _
 
-** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
+** Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
 
 ---
 
@@ -50,7 +95,7 @@ This role is with a Syrinx Financial Technology Partner. Prefer candidates local
 
 _You’ll have the opportunity to wear multiple hats and play a key role in product development with a growing start-up within a global company and innovation leader in the financial industry._
 
-** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
+** Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
 
 ---
 
@@ -59,7 +104,7 @@ This role is with a Syrinx Financial Technology Partner. Prefer candidates local
 
 _You’ll have the opportunity to wear multiple hats and play a key role in product development with a growing start-up within a global company and innovation leader in the financial industry._
 
-** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
+** Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
 
 ---
 
@@ -72,7 +117,7 @@ _Each sprint, you will write automation tests and create new test harnesses. As 
 
 _Three months and beyond, you’ll help ensure the foundation you establish with your team facilitates best practices and build a community of practice across multiple scrum teams._
 
-** Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
+** Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
 
 ---
 
@@ -96,8 +141,7 @@ The Senior Scrum Master will have responsibility for maximizing the ongoing perf
 •            Maximize the effectiveness of development and delivery teams by working cross-functionally to continually improve processes
 •            Foster a one-team atmosphere where colleagues are invested in each other’s success and the overall success of the business
 
-Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
-
+** Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
 ---
 
 ## Senior Site Reliability Engineer (SRE)
@@ -105,15 +149,6 @@ Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 U.S. Citizens and those authorized to work in the U.S. are encouraged to apply. We are unable to sponsor at this time. No Corp to Corp.
 
 As a Site Reliability Engineer, you will help design, analyze and resolve issues with infrastructure in collaboration with product development teams; you will design, deploy and manage automation tools that increase predictability as well as decrease time to market while reducing cost.
-
-**Essential Accountabilities**
-•	Hands-on design, analysis and troubleshooting of highly-distributed large-scale production systems;
-•	Ownership of reliability, uptime, capacity- and performance-analysis thereof
-•	Ensuring the repeatability, traceability, and transparency of our infrastructure automation including alignment with our standards and best practices for operational excellence
-•	Identifying highest-impact opportunities to optimize existing systems
-•	System design consulting for teams seeking to leverage or improve their production infrastructure
-•	Anticipate, build and plan capacity for upcoming product/feature launches
-•	Responsible for fully operationalizing software/systems projects including security requirements
 
 **Required Skills**:
 •	Expertise with cloud- continuous-deployment- based software development lifecycles (e.g. CI/CD)
@@ -136,7 +171,7 @@ Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
 
 ---
 ## Senior Software Engineer Consultant (.NET)
-Boston, MA or Weston, MA locations
+_Boston, MA or Weston, MA locations_
 
 **Overview**
 You will participate in a high level development capacity on a project building a robust, next gen web and desktop apps for an asset management firm in modern Microsoft technologies. Previous experience in financial services preferred, but not required. Prefer some experience working with CRM systems, and strong understanding of the various domains within an asset management firm (investment operations, performance and attribution, trading etc.)
@@ -152,7 +187,8 @@ You will participate in a high level development capacity on a project building 
 •	Experience with CI/CD and Test Driven Development
 •	Experience with cloud technologies (AWS preferred, but not a must-have)
 
-Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
+** Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
+
 ---
 
 ## Senior JavaScript Developer (ReactJS) ##
@@ -174,7 +210,8 @@ We are looking for a JavaScript Developer that has enterprise experience with Re
 •	Strong communication skills
 •	Experience with backend technology and frameworks.
 
-Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
+** Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
+
 ---
 
 ## Senior Java Developer 
@@ -193,19 +230,19 @@ You’ll have the opportunity to wear multiple hats and play a key role in produ
 •	Demonstrated familiarity with and commitment to DDD, TDD, BDD and/or CI/CD is a plus
 
 ** Non-Technical Qualifications **
-•	Highly collaborative
-•	Comfortable working directly with end-users
-•	Comfortable working as part of a larger team
-•	Demonstrated interest in creating a better development process
+* Highly collaborative
+* Comfortable working directly with end-users
+* Comfortable working as part of a larger team
+* Demonstrated interest in creating a better development process
 
-Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
+** Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
 
 ---
 
 ## Senior IoT Cloud Engineer
 We're seeking innovative, experienced and team oriented senior software engineers with proven IoT development experience in our Needham, MA location.
 The Senior IoT Software Engineer will be responsible for the design, implementation, unit testing and deployment of Service Oriented Architecture based software in alignment with REST standards in a highly scalable cloud infrastructure.
-### Qualifications:
+## Qualifications:
 * Strong skills in designing and implementing SOA based software.
 * Strong understanding of REST and SOAP standards.
 * Strong understanding of ASP.NET framework 3.5 and above, C# and data interchange standards including XML, JSON.
@@ -215,6 +252,6 @@ The Senior IoT Software Engineer will be responsible for the design, implementat
 * Hands on Experience with Azure micro services including Cloud services, Worker roles, IoT Hub and Service Fabric clusters
 * Understanding of No SQL databases and its trade-offs
 
-Apply direct to:  [apply@syrinx.com](mailto:apply@syrinx.com)
+** Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
 
 ---
