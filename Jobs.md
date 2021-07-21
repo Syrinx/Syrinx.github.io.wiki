@@ -15,6 +15,7 @@ _What we’d love to see:_
 * Database experience. Be one with SQL, know and understand the value of an ORM, and even more importantly, when not to use one
 
 Apply direct to:  [recruiters@syrinx.com](mailto:recruiters@syrinx.com)
+
 ---
 
 ## Senior Data Engineer Consultant
