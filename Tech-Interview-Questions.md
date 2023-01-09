@@ -1,4 +1,6 @@
-# iOS
+> I'm sticking with short, to-the-point answers here. When asking these questions I'm looking for the candidate to confidently be able to talk about to topic while hitting on the correct answer. Also, an "I don't know" every now and then isn't a bad thing. No on knows everything and saying they'll have to look it up instead of BS'ing through an answer can be a sign of experience.
+
+# Swift and iOS
 
 ### What is Dynamic Type?
 
@@ -27,3 +29,7 @@ Delegation allows one object to act in place of another. For example, a controll
 ### What is the difference between a synchronous and an asynchronous task?
 
 Synchronous tasks pause execution until they complete. Asynchronous run in the background and notify you when they complete.
+
+### What's the difference between a process and a thread?
+
+A process is a separate program with its own memory. Threads share memory and can be bundled inside a process.
